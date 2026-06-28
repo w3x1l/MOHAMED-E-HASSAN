@@ -1,0 +1,71 @@
+{
+  "app": {
+    "title": "K∞ Prediction System",
+    "subtitle": "Artificial Intelligence-Based Prediction of the Infinite Neutron Multiplication Factor",
+    "description": "An engineering prediction tool using Machine Learning to estimate K∞ based on LEOPARD reactor physics code datasets."
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "dataset": "Dataset Upload",
+    "training": "Training",
+    "prediction": "Prediction",
+    "history": "History",
+    "about": "About",
+    "settings": "Settings"
+  },
+  "home": {
+    "welcome": "Welcome to the K∞ Prediction Tool",
+    "start": "Start Prediction",
+    "credits": "Project Owner: Dunia Nouraldin Hnaish | Developer: Mohamed Elfgi | Supervisor: Dr. Amal Dakhil"
+  },
+  "about": {
+    "title": "About the Project",
+    "research_owner": "Research Idea / Owner: Dunia Nouraldin Hnaish",
+    "developer": "Software Developer: Mohamed Elfgi",
+    "supervisor": "Supervised by: Dr. Amal Dakhil",
+    "university": "University of Tripoli",
+    "faculty": "Faculty of Engineering",
+    "department": "Department of Nuclear Engineering",
+    "methodology": "Methodology",
+    "methodology_text": "This project implements Supervised Regression to predict the Infinite Neutron Multiplication Factor (K∞) for a Generalized Pressurized Water Reactor (PWR). Data is generated via the LEOPARD code.",
+    "disclaimer": "Disclaimer: Predictions are AI approximations based on supplied datasets, not strict reactor physics simulations."
+  },
+  "dataset": {
+    "title": "Dataset Upload",
+    "drag_drop": "Drag & drop an Excel or CSV file here, or click to select",
+    "upload_btn": "Upload Dataset",
+    "stats": "Dataset Statistics"
+  },
+  "training": {
+    "title": "Model Training",
+    "ann": "Artificial Neural Network (MLP)",
+    "rf": "Random Forest Regressor",
+    "train_btn": "Train Models",
+    "eval_metrics": "Evaluation Metrics",
+    "mae": "Mean Absolute Error (MAE)",
+    "rmse": "Root Mean Squared Error (RMSE)",
+    "r2": "R² Score"
+  },
+  "prediction": {
+    "title": "K∞ Prediction",
+    "predict_btn": "Predict K∞",
+    "result": "Predicted K∞ Value",
+    "fuel_enrichment": "Fuel Enrichment (%)",
+    "soluble_boron": "Soluble Boron Concentration (ppm)",
+    "burnable_poison": "Burnable Poison (Gd wt%)",
+    "burnup": "Burnup (MWd/tU)",
+    "fuel_temperature": "Fuel Temperature (K)",
+    "fuel_radius": "Fuel Radius (cm)",
+    "lattice_pitch": "Lattice Pitch (cm)",
+    "moderator_density": "Moderator Density (g/cm³)"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  }
+}
